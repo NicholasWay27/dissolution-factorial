@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="448" viewBox="0 0 920 448" role="img">
+<title>Temperature changes the size of the product gap</title>
+<rect width="920" height="448" rx="15" fill="#f2f7f8"/>
+<text x="36.0" y="48.0" fill="#17374b" font-family="Arial,sans-serif" font-size="28" text-anchor="start" font-weight="700">Temperature changes the size of the product gap</text>
+<text x="36.0" y="80.0" fill="#486174" font-family="Arial,sans-serif" font-size="18" text-anchor="start" font-weight="400">Predicted dissolution time in seconds at four settings</text>
+<line x1="120.00" y1="355.00" x2="824.00" y2="355.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="95.0" y="361.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="end" font-weight="400">40</text>
+<line x1="120.00" y1="303.00" x2="824.00" y2="303.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="95.0" y="309.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="end" font-weight="400">60</text>
+<line x1="120.00" y1="251.00" x2="824.00" y2="251.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="95.0" y="257.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="end" font-weight="400">80</text>
+<line x1="120.00" y1="199.00" x2="824.00" y2="199.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="95.0" y="205.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="end" font-weight="400">100</text>
+<line x1="120.00" y1="147.00" x2="824.00" y2="147.00" stroke="#cbd9df" stroke-width="1.0"/>
+<text x="95.0" y="153.0" fill="#486174" font-family="Arial,sans-serif" font-size="17" text-anchor="end" font-weight="400">120</text>
+<line x1="235.00" y1="151.41" x2="675.00" y2="282.22" stroke="#ae471c" stroke-width="4.0"/>
+<circle cx="235.00" cy="151.41" r="9" fill="#ae471c" stroke="white" stroke-width="2"/>
+<text x="217.0" y="157.4" fill="#ae471c" font-family="Arial,sans-serif" font-size="19" text-anchor="end" font-weight="700">A  118.31</text>
+<circle cx="675.00" cy="282.22" r="9" fill="#ae471c" stroke="white" stroke-width="2"/>
+<text x="693.0" y="288.2" fill="#ae471c" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="700">A  67.99</text>
+<line x1="235.00" y1="247.99" x2="675.00" y2="327.62" stroke="#006e68" stroke-width="4.0"/>
+<circle cx="235.00" cy="247.99" r="9" fill="#006e68" stroke="white" stroke-width="2"/>
+<text x="217.0" y="254.0" fill="#006e68" font-family="Arial,sans-serif" font-size="19" text-anchor="end" font-weight="700">B  81.16</text>
+<circle cx="675.00" cy="327.62" r="9" fill="#006e68" stroke="white" stroke-width="2"/>
+<text x="693.0" y="333.6" fill="#006e68" font-family="Arial,sans-serif" font-size="19" text-anchor="start" font-weight="700">B  50.53</text>
+<text x="235.0" y="387.0" fill="#17374b" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="700">Cold</text>
+<text x="675.0" y="387.0" fill="#17374b" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" font-weight="700">Room temperature</text>
+<text x="36.0" y="425.0" fill="#486174" font-family="Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400">Each point averages four combinations of water source and tablet form. Confirmation runs are excluded.</text>
+</svg>
